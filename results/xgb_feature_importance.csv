@@ -1,0 +1,14 @@
+,importance
+energy_kwh,0.48470494
+solar_radiation,0.15999655
+day_sin,0.048196353
+energy_roll7,0.043334674
+wind_speed,0.035183948
+rainfall,0.03294946
+day_cos,0.03184034
+humidity,0.030040082
+energy_lag1,0.029531937
+dayofyear,0.028626934
+month,0.026931833
+energy_lag7,0.025825815
+temp,0.02283712

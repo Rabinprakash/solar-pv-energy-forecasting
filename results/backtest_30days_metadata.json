@@ -1,0 +1,14 @@
+{
+    "forecast_horizon_days": 30,
+    "origin_step_days": 7,
+    "number_of_origins": 153,
+    "forecast_observations": 4590,
+    "first_origin": "2023-01-02",
+    "last_origin": "2025-12-01",
+    "test_start": "2023-01-03",
+    "test_end": "2026-01-01",
+    "sequence_length": 30,
+    "weather_method": "Historical climatology",
+    "reference": "Physics-based PV energy estimates",
+    "models_retrained": false
+}
